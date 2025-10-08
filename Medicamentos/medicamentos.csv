@@ -1,0 +1,2 @@
+codigo;nome;descricao;principioAtivo;dataValidade;quantidadeEstoque;preco;controlado;fornecedor_cnpj;fornecedor_razaoSocial;fornecedor_telefone;fornecedor_email;fornecedor_cidade;fornecedor_estado
+med0001;Paracetamol;adasdasd;Paracetamol;2027-10-16;100;25;false;12045631287569;Farmacia Social;62991227456;farmaciasocial@gmail.com;Goiás;GO
